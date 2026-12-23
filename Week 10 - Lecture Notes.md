@@ -794,14 +794,7 @@ What happens when memory is full? That is a setting called the eviction policy. 
 
 ## Reference
 - [Aggregation pipeline (MongoDB)](https://www.mongodb.com/docs/manual/core/aggregation-pipeline/)
-- [Aggregation stages](https://www.mongodb.com/docs/manual/reference/mql/aggregation-stages/)
-- [$group and its accumulators](https://www.mongodb.com/docs/manual/reference/operator/aggregation/group/)
-- [$unwind](https://www.mongodb.com/docs/manual/reference/operator/aggregation/unwind/)
 - [Create a free database (Redis Cloud)](https://redis.io/docs/latest/operate/rc/databases/create-database/create-free-database/)
 - [Limits of the free plan (Redis Cloud)](https://redis.io/docs/latest/operate/rc/subscriptions/view-essentials-subscription/essentials-plan-details/)
-- [redis-py guide](https://redis.io/docs/latest/develop/clients/redis-py/)
-- [Redis data types](https://redis.io/docs/latest/develop/data-types/)
-- [Redis sorted sets](https://redis.io/docs/latest/develop/data-types/sorted-sets/)
-- [Expiring keys](https://redis.io/docs/latest/commands/expire/)
 - [Python MongoDB tutorial (W3Schools)](https://www.w3schools.com/python/python_mongodb_getstarted.asp)
 - [MongoDB aggregation (W3Schools)](https://www.w3schools.com/mongodb/mongodb_aggregations_intro.php)
